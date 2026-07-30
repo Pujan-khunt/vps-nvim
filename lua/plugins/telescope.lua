@@ -8,7 +8,9 @@ return {
     keys = {
 	    {
 		    "<leader>fd",
-		    require("telescope.builtin").find_files,
+		    function()
+			    require("telescope.builtin").find_files()
+		    end,
 		    desc = "Find files in cwd"
 	    },
     },
