@@ -13,6 +13,13 @@ return {
 		    end,
 		    desc = "Find files in cwd"
 	    },
+      {
+        "<leader>fr",
+        function()
+          require("telescope.builtin").resume()
+        end,
+        desc = "Resume to previously opened picker"
+      }
     },
     opts = {
 	    defaults = {
